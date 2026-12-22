@@ -8,7 +8,7 @@
 </p>
 
 <p>
-<a href="#-citation"><img src="https://img.shields.io/badge/ISPRS%20JPRS-1f6feb?style=for-the-badge&logo=bookstack&logoColor=white" alt="ISPRS JPRS"></a>
+<a href="https://doi.org/10.1016/j.isprsjprs.2026.11.036"><img src="https://img.shields.io/badge/ISPRS%20JPRS-1f6feb?style=for-the-badge&logo=bookstack&logoColor=white" alt="ISPRS JPRS"></a>
 <a href="#%EF%B8%8F-installation"><img src="https://img.shields.io/badge/Python%203.10-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10"></a>
 <a href="#%EF%B8%8F-installation"><img src="https://img.shields.io/badge/PyTorch%202.8-ee4c2c?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch 2.8"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/Non--commercial%20license-8957e5?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik04Ljc1Ljc1VjJoLjk4NWMuMzA0IDAgLjYwMy4wOC44NjcuMjMxbDEuMjkuNzM2Yy4wMzguMDIyLjA4LjAzMy4xMjQuMDMzaDIuMjM0YS43NS43NSAwIDAgMSAwIDEuNWgtLjQyN2wyLjExMSA0LjY5MmEuNzUuNzUgMCAwIDEtLjE1NC44MzhjLS4yMS4xNzYtLjQ0MS4zMjctLjY4Ni40NUMxNC41NTYgMTAuNzggMTMuODggMTEgMTMgMTFhNC40OTggNC40OTggMCAwIDEtMi4wMjMtLjQ1NCAzLjU0NCAzLjU0NCAwIDAgMS0uNjg2LS40NS43NS43NSAwIDAgMS0uMTU0LS44MzhMMTIuMTc4IDQuNWgtLjE2MmMtLjMwNSAwLS42MDQtLjA3OS0uODY4LS4yMzFsLTEuMjktLjczNmEuMjQ1LjI0NSAwIDAgMC0uMTI0LS4wMzNIOC43NVYxM2gyLjVhLjc1Ljc1IDAgMCAxIDAgMS41aC02LjVhLjc1Ljc1IDAgMCAxIDAtMS41aDIuNVYzLjVoLS45ODRhLjI0NS4yNDUgMCAwIDAtLjEyNC4wMzNsLTEuMjg5LjczN2MtLjI2NS4xNS0uNTY0LjIzLS44NjkuMjNoLS4xNjJsMi4xMTIgNC42OTJhLjc1Ljc1IDAgMCAxLS4xNTQuODM4Yy0uMjEuMTc2LS40NDEuMzI3LS42ODYuNDVDNC41NTYgMTAuNzggMy44OCAxMSAzIDExYTQuNDk4IDQuNDk4IDAgMCAxLTIuMDIzLS40NTQgMy41NDQgMy41NDQgMCAwIDEtLjY4Ni0uNDUuNzUuNzUgMCAwIDEtLjE1NC0uODM4TDIuMTc4IDQuNUgxLjc1YS43NS43NSAwIDAgMSAwLTEuNWgyLjIzNGEuMjQ5LjI0OSAwIDAgMCAuMTI1LS4wMzNsMS4yODgtLjczN2MuMjY1LS4xNS41NjQtLjIzLjg2OS0uMjNoLjk4NFYuNzVhLjc1Ljc1IDAgMCAxIDEuNSAwWm0yLjk0NSA4LjQ3N2MuMjg1LjEzNS43MTguMjczIDEuMzA1LjI3M3MxLjAyLS4xMzggMS4zMDUtLjI3M0wxMyA2LjMyN1ptLTEwIDBjLjI4NS4xMzUuNzE4LjI3MyAxLjMwNS4yNzNzMS4wMi0uMTM4IDEuMzA1LS4yNzNMMyA2LjMyN1oiLz48L3N2Zz4=" alt="Non-commercial license"></a>
@@ -295,7 +295,19 @@ Predictions are defined up to scale; the paper aligns them to the reference dept
 
 ## 📝 Citation
 
-The BibTeX entry will be added once the article is published online.
+Paper: <https://doi.org/10.1016/j.isprsjprs.2026.11.036>
+
+```bibtex
+@article{yang2027enhancing,
+  title   = {Enhancing training-time geometric supervision for self-supervised monocular depth estimation from {UAV} imagery},
+  author  = {Yang, Xiaotian and Fukuda, Tomohiro},
+  journal = {ISPRS Journal of Photogrammetry and Remote Sensing},
+  volume  = {243},
+  pages   = {720--735},
+  year    = {2027},
+  doi     = {10.1016/j.isprsjprs.2026.11.036}
+}
+```
 
 ## 🙏 Acknowledgements
 

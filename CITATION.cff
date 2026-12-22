@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or the training triplets, please cite the paper below."
+type: software
+title: "GeoSup-UAVDepth"
+authors:
+  - family-names: "Yang"
+    given-names: "Xiaotian"
+  - family-names: "Fukuda"
+    given-names: "Tomohiro"
+url: "https://github.com/Y-XT/GeoSup-UAVDepth"
+
+preferred-citation:
+  type: article
+  title: "Enhancing training-time geometric supervision for self-supervised monocular depth estimation from UAV imagery"
+  authors:
+    - family-names: "Yang"
+      given-names: "Xiaotian"
+    - family-names: "Fukuda"
+      given-names: "Tomohiro"
+  journal: "ISPRS Journal of Photogrammetry and Remote Sensing"
+  volume: 243
+  start: 720
+  end: 735
+  year: 2027
+  month: 1
+  doi: "10.1016/j.isprsjprs.2026.11.036"
+  url: "https://doi.org/10.1016/j.isprsjprs.2026.11.036"
